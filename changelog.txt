@@ -1,0 +1,6 @@
+---------------------------------------------------------------------------------------------------
+Version: 0.1.0
+Date: 28. 11. 2026
+  Major Features:
+    - Initial release.
+    - Adds the framework for new science packs, and added 2 science packs.
