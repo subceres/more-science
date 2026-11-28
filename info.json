@@ -1,0 +1,9 @@
+{
+  "name": "more-science",
+  "version": "0.1.0",
+  "title": "More Science",
+  "author": "subceres",
+  "factorio_version": "2.1",
+  "dependencies": ["base >= 2.1"],
+  "description": "replace"
+}
