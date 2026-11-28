@@ -1,9 +1,9 @@
 {
   "name": "more-science",
-  "version": "0.1.0",
+  "version": "0.1.1",
   "title": "More Science",
   "author": "subceres",
   "factorio_version": "2.1",
   "dependencies": ["base >= 2.1"],
-  "description": "replace"
+  "description": "A mod that adds more science for you to do."
 }
